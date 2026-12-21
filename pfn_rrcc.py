@@ -1,8 +1,8 @@
 import torch
 import torch.nn.functional as F
 from torch.autograd import Variable
-from utils.kmeans import kmeans
-from utils.function import encode_onehot, calculate_prototype
+from kmeans import kmeans
+from function import encode_onehot, calculate_prototype
 def rrcc_loss(model,
              move_average,
              cross_fusion,
