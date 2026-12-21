@@ -7,10 +7,10 @@ import numpy as np
 from torch import nn
 import torch.optim as optim
 from torchvision import transforms
-from model.resnet import ResNet18
-from utils.function import ProtoCrossAttn, dual_mlp, ConfidenceLabelLoss, PrototypeSupConLoss, EMAModel
-from loss.pfn_rrcc import rrcc_loss
-from utils.dataset import CIFAR10
+from resnet import ResNet18
+from function import ProtoCrossAttn, dual_mlp, ConfidenceLabelLoss, PrototypeSupConLoss, EMAModel
+from pfn_rrcc import rrcc_loss
+from dataset import CIFAR10
 parser = argparse.ArgumentParser(description='Adversarial Training')
 parser.add_argument('--train-batch-size', type=int, default=128, metavar='N', help='training batch size')
 parser.add_argument('--test-batch-size', type=int, default=100, metavar='N', help='testing batch size')
